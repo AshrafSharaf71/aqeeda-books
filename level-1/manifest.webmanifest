@@ -1,0 +1,15 @@
+{
+  "name": "براعم العقيدة – المستوى الأول",
+  "short_name": "براعم العقيدة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eadb",
+  "theme_color": "#c46d3a",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
