@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أهل التوحيد – المستوى الخامس | أكاديمية زادي</title>
+<meta name="description" content="كتاب تفاعلي: أهل التوحيد – المستوى الخامس، من أكاديمية زادي.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#c46d3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/book.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="topbar" role="banner">
+  <button class="iconbtn" id="btnToc" aria-controls="toc" aria-expanded="false" title="الفهرس">
+    <span aria-hidden="true">☰</span><span class="lbl">الفهرس</span>
+  </button>
+  <div class="booktitle" id="bookTitle">أهل التوحيد <small>المستوى الخامس</small></div>
+  <div class="tools">
+    <span class="stars-total" id="starsTotal" title="نجومي" aria-live="polite"></span>
+    <button class="iconbtn" id="btnText" title="حجم الخط">أ+<span class="sr">تكبير الخط</span></button>
+    <button class="iconbtn" id="btnTeacher" aria-pressed="false" title="وضع المعلّم">
+      <span aria-hidden="true">👩‍🏫</span><span class="lbl">وضع المعلّم</span>
+    </button>
+    <button class="iconbtn" id="btnMenu" aria-controls="menu" aria-expanded="false" title="المزيد">
+      <span aria-hidden="true">⋯</span><span class="lbl">المزيد</span>
+    </button>
+  </div>
+  <div class="progress" role="progressbar" aria-label="التقدّم في الكتاب" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progressFill"></span></div>
+</header>
+
+<nav class="drawer" id="toc" aria-label="الفهرس" hidden>
+  <h2>الفهرس</h2>
+  <ol id="tocList"></ol>
+</nav>
+
+<div class="drawer menu" id="menu" hidden>
+  <h2>المزيد</h2>
+  <ul>
+    <li class="print-only-host"><a class="menuitem" href="print/" target="_blank" rel="noopener">🖨️ الكتاب المطبوع (PDF)</a></li>
+    <li class="print-only-host"><button class="menuitem" id="btnWorksheet">📝 طباعة ورقة عمل لهذا الدرس</button></li>
+    <li><button class="menuitem" id="btnHelp">⌨️ اختصارات المعلّم</button></li>
+    <li><button class="menuitem danger" id="btnReset">↺ مسح إجاباتي ونجومي</button></li>
+  </ul>
+  <p class="small">تُحفظ الإجابات والنجوم على هذا الجهاز فقط، دون تسجيل دخول.</p>
+</div>
+
+<main id="main" tabindex="-1"></main>
+
+<nav class="pager" aria-label="التنقّل بين الدروس">
+  <button class="navbtn" id="btnPrev">→ السابق</button>
+  <span class="where" id="where" aria-live="polite"></span>
+  <button class="navbtn primary" id="btnNext">التالي ←</button>
+</nav>
+
+<div class="teacherbar" id="teacherBar" hidden>
+  <button id="tPrev" aria-label="الخطوة السابقة">▶</button>
+  <span id="tCount" aria-live="polite"></span>
+  <button id="tNext" aria-label="الخطوة التالية">◀</button>
+  <button id="tAll">إظهار الكل</button>
+</div>
+
+<dialog id="helpDlg" aria-labelledby="helpTitle">
+  <h2 id="helpTitle">اختصارات وضع المعلّم</h2>
+  <ul>
+    <li><kbd>مسافة</kbd> أو <kbd>←</kbd> : العنصر التالي</li>
+    <li><kbd>→</kbd> : العنصر السابق</li>
+    <li><kbd>R</kbd> : إظهار الإجابة الحالية / كل الإجابات</li>
+    <li><kbd>A</kbd> : إظهار كل الصفحة</li>
+    <li><kbd>PageDown</kbd> / <kbd>PageUp</kbd> : الدرس التالي / السابق</li>
+    <li><kbd>T</kbd> : تشغيل أو إيقاف وضع المعلّم</li>
+  </ul>
+  <form method="dialog"><button class="navbtn primary">حسنًا</button></form>
+</dialog>
+
+<dialog id="resetDlg" aria-labelledby="resetTitle">
+  <h2 id="resetTitle">مسح إجاباتي ونجومي</h2>
+  <p>هل تريد مسح كل إجاباتك ونجومك على هذا الجهاز؟</p>
+  <form method="dialog"><button class="navbtn" id="resetYes" value="yes">نعم، امسح</button> <button class="navbtn primary" value="no">لا</button></form>
+</dialog>
+
+<noscript><p class="noscript">هذا الكتاب يحتاج إلى تفعيل JavaScript في المتصفح.</p></noscript>
+
+<script src="data/book-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

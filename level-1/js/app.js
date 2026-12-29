@@ -362,7 +362,7 @@
   document.addEventListener("click", function (e) {
     var t = e.target;
     var opt = t.closest(".opt"); if (opt) { answer(opt); return; }
-    var au = t.closest(".listen"); if (au) { listen(au); return; }
+    var au = t.closest(".listen"); if (au) { e.preventDefault(); listen(au); return; }
     var v = t.closest(".vbtn"); if (v && !PREVIEW) { playVideo(v.parentNode); return; }
     var cov = t.closest(".covered"); if (cov) { uncover(cov); return; }
     if (t.closest("#btnDone")) { S.done[CH[cur].id] = true; save(); updateScore(); return; }

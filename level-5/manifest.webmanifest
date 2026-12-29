@@ -1,0 +1,15 @@
+{
+  "name": "أهل التوحيد – المستوى الخامس",
+  "short_name": "أهل التوحيد",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eadb",
+  "theme_color": "#c46d3a",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
